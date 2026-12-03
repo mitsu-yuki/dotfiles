@@ -48,7 +48,7 @@ pnpm = "latest"
 python = "3.15.2"
 ripgrep = "15.2.0"
 rust = "1.100.1"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 shfmt = "3.15.0"
 stylua = "2.6.0"
 taplo = {version = "0.10.0", matching = "full"}
