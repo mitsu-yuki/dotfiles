@@ -1,6 +1,6 @@
 [tools]
 act = "0.2.99"
-air = "1.67.4"
+air = "1.67.5"
 "aqua:8051Enthusiast/biodiff" = "1.2.1"
 "aqua:JanDeDobbeleer/oh-my-posh" = "33.4.2"
 "aqua:blopker/codebook" = "0.4.1"
